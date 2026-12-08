@@ -232,6 +232,11 @@ export const COPY = {
     title: 'Fortune, by post.',
     subtitle: 'One email a week: what moved in the rankings, and whose terms changed under them.',
     placeholder: 'Get lucky bonus alerts',
+    // The field's ACCESSIBLE NAME, separate from the placeholder above. A
+    // placeholder is NOT a label: it disappears on the first keystroke, so
+    // this is the only name the field has once somebody starts typing — and
+    // it should name the field, not do the selling the placeholder does.
+    emailLabel: 'Email address',
     button: 'Subscribe',
     // The two halves of the line beside the TOP STRIP's field. Split so the
     // lead can take the deep lacquer red (5.85:1 on that ground) while the
