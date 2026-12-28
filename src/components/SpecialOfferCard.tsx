@@ -80,7 +80,7 @@ export default function SpecialOfferCard({ offer, logo: logoOverride }: { offer:
         <span
           className="text-[14px] leading-none tracking-[2px] text-gold"
           role="img"
-          aria-label={`${offer.rating} out of 5`}
+          aria-label={`Rated ${offer.rating} out of 5`}
         >
           {'★'.repeat(offer.rating)}
           <span className="text-line" aria-hidden>

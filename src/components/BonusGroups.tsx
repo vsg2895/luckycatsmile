@@ -47,10 +47,10 @@ export default function BonusGroups({ sections }: { sections: BonusSection[] }) 
             <h3 id={`bonus-${section.slug}-heading`} className="min-w-0 font-display text-[20px] text-ink sm:text-[22px]">
               <span className="[overflow-wrap:anywhere]">{section.name}</span>
               <span className="sr-only">
-                {' '}— {section.offers_count} {section.offers_count === 1 ? COPY.bonusCategory.countOne : COPY.bonusCategory.countMany}
+                {' '}— showing {section.offers.length} of {section.offers_count} {section.offers_count === 1 ? COPY.bonusCategory.countOne : COPY.bonusCategory.countMany}
               </span>
             </h3>
-            <span aria-hidden className="text-[13px] text-muted tabular-nums">{section.offers_count}</span>
+            <span aria-hidden className="text-[13px] text-muted tabular-nums">{section.offers.length} of {section.offers_count}</span>
             <span aria-hidden className="h-px min-w-6 flex-1 bg-line" />
             <Link
               href={`/bonuses/${section.slug}`}
